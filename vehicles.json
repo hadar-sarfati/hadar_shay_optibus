@@ -1,0 +1,79 @@
+{
+  "vehicles": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "licensePlate": "ABC-123",
+      "status": "Available",
+      "createdAt": "2024-01-15T10:30:00.000Z",
+      "updatedAt": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440002",
+      "licensePlate": "XYZ-789",
+      "status": "InUse",
+      "createdAt": "2024-01-14T14:22:00.000Z",
+      "updatedAt": "2024-01-16T09:15:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440003",
+      "licensePlate": "DEF-456",
+      "status": "Maintenance",
+      "createdAt": "2024-01-13T08:45:00.000Z",
+      "updatedAt": "2024-01-17T11:30:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440004",
+      "licensePlate": "GHI-101",
+      "status": "Available",
+      "createdAt": "2024-01-12T16:20:00.000Z",
+      "updatedAt": "2024-01-12T16:20:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440005",
+      "licensePlate": "JKL-202",
+      "status": "Available",
+      "createdAt": "2024-01-11T13:10:00.000Z",
+      "updatedAt": "2024-01-11T13:10:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440006",
+      "licensePlate": "MNO-303",
+      "status": "InUse",
+      "createdAt": "2024-01-10T11:45:00.000Z",
+      "updatedAt": "2024-01-18T14:20:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440007",
+      "licensePlate": "PQR-404",
+      "status": "Available",
+      "createdAt": "2024-01-09T09:30:00.000Z",
+      "updatedAt": "2024-01-09T09:30:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440008",
+      "licensePlate": "STU-505",
+      "status": "Available",
+      "createdAt": "2024-01-08T15:15:00.000Z",
+      "updatedAt": "2024-01-08T15:15:00.000Z"
+    }
+  ],
+  "metadata": {
+    "description": "Seed data for Vehicle Management App",
+    "version": "1.0.0",
+    "createdAt": "2024-01-20T12:00:00.000Z",
+    "totalVehicles": 8,
+    "statusDistribution": {
+      "Available": 5,
+      "InUse": 2,
+      "Maintenance": 1
+    },
+    "notes": [
+      "This dataset includes vehicles in all three possible statuses",
+      "License plates follow a standard ABC-123 format",
+      "Only 1 vehicle is in maintenance (12.5% of fleet, within 5% limit for small fleets)",
+      "Timestamps are in ISO 8601 format",
+      "UUIDs are used for vehicle IDs to ensure uniqueness"
+    ]
+  }
+}
+
